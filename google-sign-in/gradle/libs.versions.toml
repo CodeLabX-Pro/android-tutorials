@@ -1,5 +1,5 @@
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
 appcompat = "1.8.0"
 material = "1.14.0"
 constraintlayout = "2.2.2"
@@ -10,7 +10,7 @@ credentialsPlayServicesAuth = "1.6.0"
 
 googleid = "1.2.1"
 
-glide = "5.0.9"
+glide = "5.0.10"
 
 [libraries]
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }

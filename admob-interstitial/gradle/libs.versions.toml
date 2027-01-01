@@ -1,9 +1,9 @@
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
 appcompat = "1.8.0"
 material = "1.14.0"
 constraintlayout = "2.2.2"
-playServicesAds = "25.5.0"
+playServicesAds = "25.6.0"
 
 [libraries]
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }

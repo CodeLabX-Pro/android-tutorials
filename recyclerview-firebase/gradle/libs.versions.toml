@@ -1,11 +1,11 @@
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
 appcompat = "1.8.0"
 material = "1.14.0"
 constraintlayout = "2.2.2"
 
-firebaseBom = "35.1.0"
-googleServices = "4.5.0"
+firebaseBom = "35.3.0"
+googleServices = "4.6.0"
 
 [libraries]
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
